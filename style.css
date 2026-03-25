@@ -1,0 +1,84 @@
+/* Đổi font chữ và màu nền cho toàn bộ trang web */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+/* Trang trí cho khối chứa sổ tay */
+.container {
+    background-color: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 0;
+}
+
+/* Làm đẹp ô nhập chữ */
+input {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Làm đẹp nút bấm */
+button {
+    width: 22%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #45a049; /* Đổi màu xanh đậm hơn một chút khi di chuột vào */
+}
+
+/* Trang trí danh sách ghi chú */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 5px;
+    border-left: 5px solid #4CAF50; /* Đường viền xanh lá bên trái tạo điểm nhấn */
+
+    /* Thêm 3 dòng này để dàn trang Flexbox */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Trang trí riêng cho nút Xóa */
+.delete-btn {
+    background-color: #ff4d4d; /* Màu đỏ */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    width: auto; /* Ghi đè lại cái width 22% của nút Thêm ở trên */
+}
+
+.delete-btn:hover {
+    background-color: #e60000; /* Đỏ đậm hơn khi di chuột vào */
+}
